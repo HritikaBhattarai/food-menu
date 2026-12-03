@@ -1,0 +1,68 @@
+
+/* General page styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+}
+
+/* Main container */
+.menu-container {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Main heading */
+h1 {
+  color: #1e293b;
+  font-size: 32px;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-bottom: 35px;
+}
+
+/* Arrange food cards horizontally */
+.food-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* Food card styling */
+.food-card {
+  background-color: white;
+  width: 250px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Hover effect */
+.food-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Food image */
+.food-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Food name */
+.food-card h2 {
+  color: #1e293b;
+}
+
+/* Food price */
+.food-card p {
+  color: #64748b;
+}
+
